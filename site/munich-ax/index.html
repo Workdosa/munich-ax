@@ -14,11 +14,20 @@
   <main class="reveal" aria-label="뮌헨 한인 사업자를 위한 AX 발표">
     <div class="slides">
       <section id="cover">
-        <h1>Zero Compromise,<br>Half the Time</h1>
-        <p class="cover-translation">타협 없는 결과물, 더 짧아진 업무 시간</p>
-        <p class="subtitle">뮌헨 한인 사업자를 위한 AX 이야기</p>
-        <p class="byline">조승현</p>
+        <div class="cover-layout">
+          <div>
+            <h1>Zero Compromise,<br>Half the Time</h1>
+            <p class="cover-translation">타협 없는 결과물, 더 짧아진 업무 시간</p>
+            <p class="subtitle">뮌헨 한인 사업자를 위한 AX 이야기</p>
+            <p class="byline">조승현</p>
+          </div>
+          <img class="cover-qr" src="./assets/examples/presentation-qr.png" width="2048" height="2048" alt="휴대폰으로 발표를 여는 QR 코드">
+        </div>
       </section>
+
+      <div class="share-qr-corner">
+        <img src="./assets/examples/presentation-qr.png" width="2048" height="2048" alt="발표 페이지 QR 코드">
+      </div>
 
       <section id="questions" aria-label="AI 사용 돌아보기">
         <div class="stages">
@@ -121,7 +130,18 @@
               <p class="source">연합뉴스 · 2026.11.24</p>
             </div>
           </div>
-          <div class="stage fragment fade-in" data-fragment-index="0">
+          <div class="stage fragment current-visible" data-fragment-index="0">
+            <h2>AI 비서에 메일과 파일을 연결하면?</h2>
+            <ul class="agent-icons" aria-label="AI 비서 제품 예시">
+              <li><a href="https://grok.com/product/bot" target="_blank" rel="noopener noreferrer"><img src="./assets/examples/agents/grok-bot.webp" width="76" height="76" alt="">GrokBot</a></li>
+              <li><a href="https://muse.ai/" target="_blank" rel="noopener noreferrer"><img src="./assets/examples/agents/muse.svg" width="76" height="76" alt="">Meta Muse</a></li>
+              <li><a href="https://openai.com/index/introducing-dots/" target="_blank" rel="noopener noreferrer"><img src="./assets/examples/agents/dots.svg" width="76" height="76" alt="">OpenAI Dots</a></li>
+              <li><a href="https://instinct.com/" target="_blank" rel="noopener noreferrer"><img src="./assets/examples/agents/instinct.png" width="76" height="76" alt="">Instinct</a></li>
+              <li><a href="https://www.pickle.com/" target="_blank" rel="noopener noreferrer"><img src="./assets/examples/agents/pickle.png" width="76" height="76" alt="">Pickle</a></li>
+            </ul>
+            <p class="agent-question">비서는 어디까지 볼 수 있고, 건넨 자료는 어디에 남을까요?</p>
+          </div>
+          <div class="stage fragment fade-in" data-fragment-index="1">
             <h2>어떤 자료가 나가고,<br>보내기 전에 내가 확인할 수 있나?</h2>
           </div>
         </div>
