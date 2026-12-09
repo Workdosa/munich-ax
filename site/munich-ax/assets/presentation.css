@@ -91,6 +91,15 @@ body {
 .tool-grid > div { min-width: 0; padding: 10px 14px; border: 1px solid var(--line); background: white; }
 .tool-grid h3 { margin-bottom: 8px; color: var(--accent); }
 .tool-grid img { display: block; width: 100%; height: 180px; object-fit: contain; object-position: left center; }
+.deck-mode .tool-card-side {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+}
+.deck-mode .tool-card-side h3 { margin: 0; font-size: 25px; }
+.deck-mode .tool-card-side img { height: 224px; object-position: right center; }
+.tool-channel { display: block; color: var(--muted); font-size: .72em; margin-top: 4px; }
 .pair h3 { margin-bottom: 10px; color: var(--accent); }
 .components { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-bottom: 14px; font-size: 22px; line-height: 1.4; }
 .component { display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 6px; background: var(--tint); color: var(--accent); font-weight: 700; white-space: nowrap; }
@@ -157,6 +166,7 @@ html:not(.deck-mode) .reveal { font-size: clamp(20px, 5.5vw, 34px); touch-action
 html:not(.deck-mode) .reveal .slides > section {
   display: block;
   position: static;
+  pointer-events: auto;
   box-sizing: border-box;
   padding: 52px 6vw;
   border-bottom: 1px solid var(--line);
@@ -170,6 +180,7 @@ html:not(.deck-mode) .cover-layout { grid-template-columns: 1fr; gap: 24px; }
 html:not(.deck-mode) .cover-qr { width: min(100%, 210px); }
 html:not(.deck-mode) .share-qr-corner {
   position: sticky;
+  pointer-events: none;
   top: 0;
   z-index: 2;
   width: 76px;
