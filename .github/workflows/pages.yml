@@ -18,10 +18,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Prepare public presentation only
+      - name: Prepare public presentation and presenter notes
         run: |
           mkdir -p public/assets/reveal
           cp site/munich-ax/index.html public/index.html
+          mkdir -p public/_hidden/notes
+          cp site/munich-ax/_hidden/notes/index.html public/_hidden/notes/index.html
           cp site/munich-ax/assets/presentation.css site/munich-ax/assets/presentation.js public/assets/
           cp -R site/munich-ax/assets/examples public/assets/examples
           cp site/munich-ax/assets/reveal/reveal.css site/munich-ax/assets/reveal/reveal.js site/munich-ax/assets/reveal/LICENSE public/assets/reveal/
