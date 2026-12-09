@@ -95,7 +95,7 @@
             <div class="stages prompts">
               <div class="stage fragment fade-out" data-fragment-index="5">
                 <p class="label">처음 부탁한 일 · 독일어로 답장 쓰기</p>
-                <p>배달비는 누가 정할까요?</p>
+                <p>지난 답장처럼 이번에도 무료일까요?</p>
               </div>
               <div class="stage fragment current-visible" data-fragment-index="5">
                 <p class="label">내 새 요청 · 답장 전에 내가 결정할 게 뭐야?</p>
@@ -106,13 +106,14 @@
                 <p><strong>이번 주문 결정</strong> 배달 5유로 / 픽업 무료</p>
               </div>
             </div>
-            <p class="memo fragment" data-fragment-index="7">다음 주문에 쓸 메모 · 20개 미만이면 배달비와 무료 픽업을 함께 안내</p>
+            <p class="memo fragment" data-fragment-index="7">다음 주문에 쓸 메모 · 20개 미만이면 그날 배달비와 무료 픽업을 함께 안내</p>
           </div>
         </div>
       </section>
 
       <section id="ai-tools" aria-label="함께 살펴볼 네 가지 AI 도구">
-        <h2>함께 살펴볼 AI 도구</h2>
+        <h2>검색창에서 업무 비서까지</h2>
+        <p class="label">“제 AI도 가격표와 지난 대화를 참고하는데요?”</p>
         <div class="tool-grid">
           <div><h3>구글 AI 모드</h3><img src="./assets/examples/google-ai.png" alt="구글 AI 모드 화면 예시"></div>
           <div><h3>ChatGPT</h3><img src="./assets/examples/chatgpt.png" alt="ChatGPT 화면 예시"></div>
@@ -124,19 +125,12 @@
       <section id="delegate" aria-label="같은 주문, 어디부터 맡길까">
         <h2>같은 주문, 어디부터 맡길까?</h2>
         <blockquote>“금요일에 도시락 12개, 배달도 되죠?”</blockquote>
-        <div class="stages comparisons">
-          <div class="stage fragment fade-out pair" data-fragment-index="0">
-            <div><h3>구글 AI 모드</h3><div class="components" aria-label="LLM"><span class="component"><span aria-hidden="true">◉</span> LLM</span></div><p>“무료 픽업을 독일어로 뭐라고 하지?”</p></div>
-            <div><h3>ChatGPT</h3><div class="components" aria-label="LLM, MCP"><span class="component"><span aria-hidden="true">◉</span> LLM</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⌘</span> MCP</span></div><p>“배달 5유로, 픽업 무료라고 답장 써줘.”</p></div>
-          </div>
-          <div class="stage fragment current-visible pair" data-fragment-index="0">
-            <div><h3>ChatGPT</h3><div class="components" aria-label="LLM, MCP"><span class="component"><span aria-hidden="true">◉</span> LLM</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⌘</span> MCP</span></div><p>“제가 가격표를 찾아 붙일게요.”</p></div>
-            <div><h3>OpenClaw</h3><div class="components" aria-label="LLM, MCP, Harness"><span class="component"><span aria-hidden="true">◉</span> LLM</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⌘</span> MCP</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⚙</span> Harness</span></div><p>“연결된 가격표에서 조건을 찾아 답장을 준비해줘.”</p></div>
-          </div>
-          <div class="stage fragment fade-in pair" data-fragment-index="1">
-            <div><h3>OpenClaw</h3><div class="components" aria-label="LLM, MCP, Harness"><span class="component"><span aria-hidden="true">◉</span> LLM</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⌘</span> MCP</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⚙</span> Harness</span></div><p>“쓰던 앱을 연결해 비서를 꾸릴래요.”</p></div>
-            <div><h3>피클</h3><div class="components" aria-label="LLM, MCP, Harness, Skills"><span class="component"><span aria-hidden="true">◉</span> LLM</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⌘</span> MCP</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⚙</span> Harness</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">✦</span> Skills</span></div><p>“준비된 비서 앱을 열고 바로 일을 맡길래요.”</p></div>
-          </div>
+        <p class="label">주문 한 건으로 익히는 네 개념 · 제품별 사용 예시</p>
+        <div class="pair stage comparisons">
+          <div><h3>구글 AI 모드</h3><div class="components"><span class="component">LLM · 표현을 만드는 언어 모델</span></div><p><strong>표현 찾기</strong><br>“무료 픽업을 독일어로 뭐라고 하지?”</p></div>
+          <div><h3>ChatGPT</h3><div class="components"><span class="component">MCP · 외부 도구 연결 표준</span></div><p><strong>답장 쓰기</strong><br>“가격표를 보고 독일어 답장을 써줘.”</p></div>
+          <div><h3>OpenClaw</h3><div class="components"><span class="component">Harness · 실행 단계 관리</span></div><p><strong>쓰던 앱 연결하기</strong><br>“가격표를 열고, 배달비가 비었으면 물어봐.”</p></div>
+          <div><h3>피클</h3><div class="components"><span class="component">Skills · 다시 쓸 업무 절차</span></div><p><strong>준비된 비서 쓰기</strong><br>“다음 주문도 이 순서로 준비해줘.”</p></div>
         </div>
       </section>
 
@@ -174,36 +168,37 @@
             </a>
           </div>
           <div class="stage fragment fade-in" data-fragment-index="1">
-            <h2>어떤 자료가 나가고,<br>보내기 전에 내가 확인할 수 있나?</h2>
+            <h2>몇 년 뒤, 그 배달 기준을 다시 찾으려면?</h2>
+            <p>비서에게 그날 상황을 설명할까요?<br>주문받은 달의 폴더를 열어볼까요?</p>
           </div>
         </div>
       </section>
 
       <section id="workbench" aria-label="워크벤치로 다음 주문 준비">
-        <h2>워크벤치로 다음 주문 준비</h2>
-        <blockquote>“이번엔 15개요.”</blockquote>
+        <h2>지난 주문 폴더에서 메모 한 장을 고릅니다</h2>
+        <blockquote>단골의 다음 주문 · “이번엔 15개요.”</blockquote>
         <div class="inputs fragment" data-fragment-index="0">
-          <p><span class="label">선택한 새 문의</span>도시락 15개</p>
-          <p><span class="label">선택한 오늘 가격표</span>오늘 적용할 배달비</p>
-          <p><span class="label">선택한 확인 메모</span>20개 미만이면 배달비와 무료 픽업을 함께 안내</p>
+          <p><span class="label">새 문의</span>도시락 15개</p>
+          <p><span class="label">오늘 가격표</span>20개부터 무료 · 그 미만은 금액 미기재</p>
+          <p><span class="label">주문 폴더 › 지난달 › 배달 메모</span>20개 미만이면 배달비와 무료 픽업을 함께 안내</p>
         </div>
-        <p class="request fragment" data-fragment-index="1">“이번 주문도 같은 기준으로 답장 준비해줘.”</p>
-        <div class="checks fragment" data-fragment-index="2">
-          <p>자료가 없으면 확인 요청</p>
-          <p>발송 전 사장님 확인</p>
+        <p class="privacy fragment" data-fragment-index="0">이번에 쓸 자료는 이 세 가지. 지난 견적의 5유로는 제외합니다.</p>
+        <p class="request fragment" data-fragment-index="1">“이번 주문도 같은 기준으로 준비해줘.”</p>
+        <div class="fragment" data-fragment-index="2">
+          <p><strong>AI의 첫 질문</strong> “이번 배달비는 얼마로 안내할까요?”</p>
+          <p class="label">사장님이 금액 결정 → 배달비와 무료 픽업을 담은 초안 → 발송 전 확인</p>
         </div>
-        <p class="privacy fragment" data-fragment-index="0">원본은 내 PC에, AI에는 고른 자료만</p>
       </section>
 
       <section id="pilot" aria-label="워크벤치의 세 가지 강점">
-        <h2>다음 주문은 짧게 부탁해도 됩니다</h2>
+        <h2>짧게 부탁해서, 보낼 수 있는 답장까지</h2>
         <p class="intro">“이번 주문도 지난번처럼 답장 준비해줘.”</p>
         <ul class="criteria">
           <li><strong>필요한 자료만 꺼내 쓰기</strong><span>내 PC에 모아 둔 자료와 답변에서 가격표와 지난 메모만 골라 요청을 다듬습니다. 난이도에 맞는 모델로 속도와 비용을 조절합니다.</span></li>
           <li><strong>모르면 묻고, 반복하면 스킬로</strong><span>배달비가 빠졌다면 Ask Before Answer 팝업으로 묻습니다. 같은 부탁이 세 번 나오면 스킬로 만들고 사용법도 안내합니다.</span></li>
           <li><strong>AI를 바꿔도 하던 일은 그대로</strong><span>ChatGPT · Gemini · Claude에서 같은 자료와 대화를 이어갑니다. 세 서비스를 구독하면 요청마다 모델을 고를 수 있습니다.</span></li>
         </ul>
-        <p class="closing-line">“개떡같이 말해도 찰떡같이” 알아듣도록, 필요한 맥락을 건넵니다.</p>
+        <p class="closing-line">가장 줄이고 싶은 시간 · 부탁을 시작해 답장을 확인하고 보낼 준비가 될 때까지</p>
         <p>도시락 답장처럼, 여러분의 가게에서도 매번 되풀이하는 일 하나가 출발점입니다.</p>
       </section>
 
