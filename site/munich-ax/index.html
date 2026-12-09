@@ -125,12 +125,20 @@
       <section id="delegate" aria-label="같은 주문, 어디부터 맡길까">
         <h2>같은 주문, 어디부터 맡길까?</h2>
         <blockquote>“금요일에 도시락 12개, 배달도 되죠?”</blockquote>
-        <p class="label">주문 한 건으로 익히는 네 개념 · 제품별 사용 예시</p>
-        <div class="pair stage comparisons">
-          <div><h3>구글 AI 모드</h3><div class="components"><span class="component">LLM · 표현을 만드는 언어 모델</span></div><p><strong>표현 찾기</strong><br>“무료 픽업을 독일어로 뭐라고 하지?”</p></div>
-          <div><h3>ChatGPT</h3><div class="components"><span class="component">MCP · 외부 도구 연결 표준</span></div><p><strong>답장 쓰기</strong><br>“가격표를 보고 독일어 답장을 써줘.”</p></div>
-          <div><h3>OpenClaw</h3><div class="components"><span class="component">Harness · 실행 단계 관리</span></div><p><strong>쓰던 앱 연결하기</strong><br>“가격표를 열고, 배달비가 비었으면 물어봐.”</p></div>
-          <div><h3>피클</h3><div class="components"><span class="component">Skills · 다시 쓸 업무 절차</span></div><p><strong>준비된 비서 쓰기</strong><br>“다음 주문도 이 순서로 준비해줘.”</p></div>
+        <p class="label">LLM 위에 하나씩 쌓아 올리기 · 제품별 사용 예시</p>
+        <div class="stages comparisons">
+          <div class="stage fragment fade-out pair" data-fragment-index="0">
+            <div><h3>구글 AI 모드</h3><div class="components" aria-label="LLM"><span class="component"><span aria-hidden="true">◉</span> LLM</span></div><p><strong>표현 찾기</strong><br>“무료 픽업을 독일어로 뭐라고 하지?”</p></div>
+            <div><h3>ChatGPT</h3><div class="components" aria-label="LLM, MCP"><span class="component"><span aria-hidden="true">◉</span> LLM</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⌘</span> MCP</span></div><p><strong>답장 쓰기</strong><br>“가격표를 보고 독일어 답장을 써줘.”</p></div>
+          </div>
+          <div class="stage fragment current-visible pair" data-fragment-index="0">
+            <div><h3>ChatGPT</h3><div class="components" aria-label="LLM, MCP"><span class="component"><span aria-hidden="true">◉</span> LLM</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⌘</span> MCP</span></div><p><strong>답장 쓰기</strong><br>“가격표를 보고 독일어 답장을 써줘.”</p></div>
+            <div><h3>OpenClaw</h3><div class="components" aria-label="LLM, MCP, Harness"><span class="component"><span aria-hidden="true">◉</span> LLM</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⌘</span> MCP</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⚙</span> Harness</span></div><p><strong>쓰던 앱 연결하기</strong><br>“가격표를 열고, 배달비가 비었으면 물어봐.”</p></div>
+          </div>
+          <div class="stage fragment fade-in pair" data-fragment-index="1">
+            <div><h3>OpenClaw</h3><div class="components" aria-label="LLM, MCP, Harness"><span class="component"><span aria-hidden="true">◉</span> LLM</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⌘</span> MCP</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⚙</span> Harness</span></div><p><strong>쓰던 앱 연결하기</strong><br>“가격표를 열고, 배달비가 비었으면 물어봐.”</p></div>
+            <div><h3>피클</h3><div class="components" aria-label="LLM, MCP, Harness, Skills"><span class="component"><span aria-hidden="true">◉</span> LLM</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⌘</span> MCP</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⚙</span> Harness</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">✦</span> Skills</span></div><p><strong>준비된 비서 쓰기</strong><br>“다음 주문도 이 순서로 준비해줘.”</p></div>
+          </div>
         </div>
       </section>
 
