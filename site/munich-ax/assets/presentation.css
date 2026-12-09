@@ -101,7 +101,7 @@ body {
 
 html:not(.deck-mode) .reveal,
 html:not(.deck-mode) .reveal .slides { position: static; width: auto; height: auto; overflow: visible; }
-html:not(.deck-mode) .reveal { font-size: clamp(20px, 5.5vw, 34px); }
+html:not(.deck-mode) .reveal { font-size: clamp(20px, 5.5vw, 34px); touch-action: pan-y pinch-zoom; }
 html:not(.deck-mode) .reveal .slides > section {
   display: block;
   position: static;

@@ -1,6 +1,10 @@
 // The projection layout keeps the demo's Reveal.js deck structure and linear navigation.
-const readingView = window.matchMedia("(max-width: 600px) and (orientation: portrait)");
+const readingView = window.matchMedia("(max-width: 600px) and (orientation: portrait), (max-width: 900px) and (max-height: 600px) and (pointer: coarse)");
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+// Reveal sets inline layout and visibility state; reload when changing modes so
+// rotating or resizing cannot leave the reading view with a locked deck.
+readingView.addEventListener("change", () => window.location.reload());
 
 if (!readingView.matches && typeof Reveal !== "undefined") {
   document.documentElement.classList.add("deck-mode");
