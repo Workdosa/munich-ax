@@ -33,40 +33,53 @@
         <div class="stages">
           <div class="stage fragment fade-out" data-fragment-index="0">
             <h2>지금 유료로 구독하는 AI가 몇 개인가요?</h2>
-            <p class="choices">없음 · 주먹<br>하나 · 한 손가락<br>둘 이상 · 두 손가락</p>
+            <ul class="hand-votes" aria-label="구독 수를 손으로 표시">
+              <li><span role="img" aria-label="주먹">✊</span>없음</li>
+              <li><span role="img" aria-label="한 손가락">☝️</span>하나</li>
+              <li><span role="img" aria-label="두 손가락">✌️</span>둘 이상</li>
+            </ul>
           </div>
           <div class="stage fragment current-visible" data-fragment-index="0">
             <h2>지난 한 주 동안 일할 때<br>가장 자주 쓴 AI는 무엇인가요?</h2>
             <p class="choices">구글 검색 AI 모드 / ChatGPT / Gemini / Claude<br>이번 주엔 안 썼다 / 그 밖의 도구</p>
           </div>
           <div class="stage fragment fade-in" data-fragment-index="1">
-            <h2>마지막으로 AI에 맡긴 일에서<br>자료를 찾아 넣거나 초안을 많이 고쳤나요?</h2>
+            <div class="questions-reflection">
+              <h2>AI 에게 답변을 요청할 때, 업무 자료를 찾아 넣은 적이 있나요?<br>
+                그 AI 가 준 초안을 그대로 쓸 수 있던가요?</h2>
+              <img src="./assets/examples/ai-draft-reflection.jpg" width="1200" height="512"
+                alt="업무 자료를 찾아 AI 채팅에 첨부하는 모습과, AI가 작성한 초안을 보내기 전에 펜으로 고치는 모습">
+            </div>
           </div>
         </div>
       </section>
 
       <section id="order" aria-label="AI는 ‘시키면’ 다 할 수 있다">
         <div class="stages">
-          <div class="stage fragment fade-out" data-fragment-index="0">
-            <h2><a href="https://youtu.be/LL5fUknT7aw" target="_blank" rel="noopener noreferrer">‘개발자’ 된 사장님들‥<br>골목 식당 파고든 AI</a></h2>
-            <p class="source">MBC 뉴스투데이 · 2026.12.07</p>
+          <div class="stage slide-qr-stage fragment fade-out" id="qr-stage-order" data-fragment-index="0">
+            <div class="slide-qr-content">
+              <h2><a href="https://youtu.be/LL5fUknT7aw" target="_blank" rel="noopener noreferrer">‘개발자’ 된 사장님들‥<br>골목 식당 파고든 AI</a></h2>
+              <p class="source">MBC 뉴스투데이 · 2026.12.07</p>
+            </div>
+            <a class="slide-qr" href="https://workdosa.github.io/munich-ax/#/order">
+              <img src="./assets/examples/qr-order.png" width="516" height="516" alt="휴대폰에서 이 장면 열기">
+            </a>
           </div>
-          <div class="stage fragment current-visible" data-fragment-index="0">
-            <h2 class="order-thesis">AI는 <em>‘시키면’</em><br>다 할 수 있다</h2>
+          <div class="stage fragment" data-fragment-index="0">
+            <div class="fragment fade-out thesis-step" data-fragment-index="2">
+              <h2 class="order-thesis">AI는 <span class="thesis-blank"><em class="fragment" data-fragment-index="1">‘시키면’</em></span><br>다 할 수 있다</h2>
+            </div>
           </div>
-          <div class="stage fragment current-visible" data-fragment-index="1">
+          <div class="stage fragment current-visible" data-fragment-index="2">
             <figure class="exam-result">
               <figcaption>
-                <h2>공개 수능 문항 풀이 실험</h2>
+                <h2>수능에서 만점을 받은 사람을 직원으로 써본 적 있으세요?</h2>
                 <p class="exam-score">450점 / 450점</p>
-                <p>실제 응시 성적이 아닌<br>이미지에 표시된 대시보드 환산 점수</p>
+                <p>공개 수능 문항 풀이 실험<br>실제 응시 성적이 아닌 대시보드 환산 점수</p>
                 <p class="source">자료 · 구유겸 수능 LLM 풀이 대시보드<br><a href="https://www.edaily.co.kr/news/read?gubun=E&amp;newsid=01361206645647688" target="_blank" rel="noopener noreferrer">이데일리 보도</a></p>
               </figcaption>
               <img src="./assets/examples/suneung-ai-scores.png" width="1055" height="1491" alt="2027학년도 공개 수능 문항 풀이 대시보드 이미지. GPT-6.2 Astra와 Gemini 4 Neon이 각각 환산 점수 450.0점으로 공동 1위.">
             </figure>
-          </div>
-          <div class="stage fragment current-visible" data-fragment-index="2">
-            <h2 class="order-question">수능에서 만점을 받은 사람을<br>직원으로 써본 적 있으세요?</h2>
           </div>
           <div class="stage fragment current-visible" data-fragment-index="3">
             <h2 class="order-question">누구보다 문제를 잘 푸는 직원이 있다면,<br>우리는 일을 제대로 시키고 있을까요?</h2>
@@ -80,11 +93,20 @@
             </div>
             <p class="rate">가격표 · 20개부터 무료 배달</p>
             <div class="stages prompts">
-              <p class="stage fragment fade-out" data-fragment-index="5">“독일어로 답장 써줘.”</p>
-              <p class="stage fragment current-visible" data-fragment-index="5">“답장 전에 내가 결정할 게 뭐야?”</p>
-              <p class="stage fragment fade-in" data-fragment-index="6"><span class="label">사장님 결정</span> <strong>배달 5유로 / 픽업 무료</strong></p>
+              <div class="stage fragment fade-out" data-fragment-index="5">
+                <p class="label">처음 부탁한 일 · 독일어로 답장 쓰기</p>
+                <p>배달비는 누가 정할까요?</p>
+              </div>
+              <div class="stage fragment current-visible" data-fragment-index="5">
+                <p class="label">내 새 요청 · 답장 전에 내가 결정할 게 뭐야?</p>
+                <p><strong>AI의 확인 질문</strong> “이번 12개 주문도 배달비를 면제할까요?”</p>
+              </div>
+              <div class="stage fragment fade-in" data-fragment-index="6">
+                <p class="label">사장님이 정하면 AI가 독일어 답장을 준비</p>
+                <p><strong>이번 주문 결정</strong> 배달 5유로 / 픽업 무료</p>
+              </div>
             </div>
-            <p class="memo fragment" data-fragment-index="7">업무 메모 · 20개 미만이면 배달비와 무료 픽업을 함께 안내</p>
+            <p class="memo fragment" data-fragment-index="7">다음 주문에 쓸 메모 · 20개 미만이면 배달비와 무료 픽업을 함께 안내</p>
           </div>
         </div>
       </section>
@@ -120,26 +142,36 @@
 
       <section id="data" aria-label="업무 자료와 발송 확인">
         <div class="stages">
-          <div class="stage fragment fade-out" data-fragment-index="0">
-            <div class="press">
-              <h2><a href="https://weekly.donga.com/economy/article/all/11/6489337/1" target="_blank" rel="noopener noreferrer">AI 에이전트, 편리한 만큼<br>내 관계망 전체를 위험에 빠뜨릴 수도</a></h2>
-              <p class="source">주간동아 · 2026.12.06</p>
+          <div class="stage slide-qr-stage fragment fade-out" id="qr-stage-data" data-fragment-index="0">
+            <div class="slide-qr-content">
+              <div class="press">
+                <h2><a href="https://weekly.donga.com/economy/article/all/11/6489337/1" target="_blank" rel="noopener noreferrer">AI 에이전트, 편리한 만큼<br>내 관계망 전체를 위험에 빠뜨릴 수도</a></h2>
+                <p class="source">주간동아 · 2026.12.06</p>
+              </div>
+              <div class="press">
+                <h2><a href="https://www.yna.co.kr/view/AKR20261124142900017" target="_blank" rel="noopener noreferrer">전화·결제 대신하는 AI 에이전트 확산에…<br>KISA, 보안수칙 권고</a></h2>
+                <p class="source">연합뉴스 · 2026.11.24</p>
+              </div>
             </div>
-            <div class="press">
-              <h2><a href="https://www.yna.co.kr/view/AKR20261124142900017" target="_blank" rel="noopener noreferrer">전화·결제 대신하는 AI 에이전트 확산에…<br>KISA, 보안수칙 권고</a></h2>
-              <p class="source">연합뉴스 · 2026.11.24</p>
-            </div>
+            <a class="slide-qr" href="https://workdosa.github.io/munich-ax/#/data">
+              <img src="./assets/examples/qr-data.png" width="516" height="516" alt="휴대폰에서 이 장면 열기">
+            </a>
           </div>
-          <div class="stage fragment current-visible" data-fragment-index="0">
-            <h2>AI 비서에 메일과 파일을 연결하면?</h2>
-            <ul class="agent-icons" aria-label="AI 비서 제품 예시">
-              <li><a href="https://grok.com/product/bot" target="_blank" rel="noopener noreferrer"><img src="./assets/examples/agents/grok-bot.webp" width="76" height="76" alt="">GrokBot</a></li>
-              <li><a href="https://muse.ai/" target="_blank" rel="noopener noreferrer"><img src="./assets/examples/agents/muse.svg" width="76" height="76" alt="">Meta Muse</a></li>
-              <li><a href="https://openai.com/index/introducing-dots/" target="_blank" rel="noopener noreferrer"><img src="./assets/examples/agents/dots.svg" width="76" height="76" alt="">OpenAI Dots</a></li>
-              <li><a href="https://instinct.com/" target="_blank" rel="noopener noreferrer"><img src="./assets/examples/agents/instinct-icon.png" width="76" height="76" alt="">Instinct</a></li>
-              <li><a href="https://www.pickle.com/" target="_blank" rel="noopener noreferrer"><img src="./assets/examples/agents/pickle.svg" width="76" height="76" alt="">Pickle</a></li>
-            </ul>
-            <p class="agent-question">비서는 어디까지 볼 수 있고, 건넨 자료는 어디에 남을까요?</p>
+          <div class="stage slide-qr-stage fragment current-visible" id="qr-stage-data-agents" data-fragment-index="0">
+            <div class="slide-qr-content">
+              <h2>AI 비서에 메일과 파일을 연결하면?</h2>
+              <ul class="agent-icons" aria-label="AI 비서 제품 예시">
+                <li><a href="https://grok.com/product/bot" target="_blank" rel="noopener noreferrer"><img src="./assets/examples/agents/grok-bot.webp" width="76" height="76" alt="">GrokBot</a></li>
+                <li><a href="https://muse.ai/" target="_blank" rel="noopener noreferrer"><img src="./assets/examples/agents/muse.svg" width="76" height="76" alt="">Meta Muse</a></li>
+                <li><a href="https://openai.com/index/introducing-dots/" target="_blank" rel="noopener noreferrer"><img src="./assets/examples/agents/dots.svg" width="76" height="76" alt="">OpenAI Dots</a></li>
+                <li><a href="https://instinct.com/" target="_blank" rel="noopener noreferrer"><img src="./assets/examples/agents/instinct-icon.png" width="76" height="76" alt="">Instinct</a></li>
+                <li><a href="https://www.pickle.com/" target="_blank" rel="noopener noreferrer"><img src="./assets/examples/agents/pickle.svg" width="76" height="76" alt="">Pickle</a></li>
+              </ul>
+              <p class="agent-question">비서는 어디까지 볼 수 있고, 건넨 자료는 어디에 남을까요?</p>
+            </div>
+            <a class="slide-qr" href="https://workdosa.github.io/munich-ax/#/data/0">
+              <img src="./assets/examples/qr-data-agents.png" width="516" height="516" alt="휴대폰에서 이 장면 열기">
+            </a>
           </div>
           <div class="stage fragment fade-in" data-fragment-index="1">
             <h2>어떤 자료가 나가고,<br>보내기 전에 내가 확인할 수 있나?</h2>
@@ -163,15 +195,15 @@
         <p class="privacy fragment" data-fragment-index="0">원본은 내 PC에, AI에는 고른 자료만</p>
       </section>
 
-      <section id="pilot" aria-label="반복 업무 전후 비교">
-        <h2>사장님이 다시 한 일 하나부터</h2>
-        <p class="intro">같은 비식별 예시로 지금 방식과 워크벤치 방식을 비교합니다.</p>
+      <section id="pilot" aria-label="워크벤치의 세 가지 강점">
+        <h2>다음 주문은 짧게 부탁해도 됩니다</h2>
+        <p class="intro">“이번 주문도 지난번처럼 답장 준비해줘.”</p>
         <ul class="criteria">
-          <li>걸린 시간</li>
-          <li>빠진 항목</li>
-          <li>사람이 고친 부분</li>
+          <li><strong>필요한 자료만 꺼내 쓰기</strong><span>내 PC에 모아 둔 자료와 답변에서 가격표와 지난 메모만 골라 요청을 다듬습니다. 난이도에 맞는 모델로 속도와 비용을 조절합니다.</span></li>
+          <li><strong>모르면 묻고, 반복하면 스킬로</strong><span>배달비가 빠졌다면 Ask Before Answer 팝업으로 묻습니다. 같은 부탁이 세 번 나오면 스킬로 만들고 사용법도 안내합니다.</span></li>
+          <li><strong>AI를 바꿔도 하던 일은 그대로</strong><span>ChatGPT · Gemini · Claude에서 같은 자료와 대화를 이어갑니다. 세 서비스를 구독하면 요청마다 모델을 고를 수 있습니다.</span></li>
         </ul>
-        <p class="closing-line">결과를 보고 계속 쓸지 사장님이 결정합니다.</p>
+        <p class="closing-line">“개떡같이 말해도 찰떡같이” 알아듣도록, 필요한 맥락을 건넵니다.</p>
       </section>
 
       <section id="discussion" aria-label="현장 의견과 질문">
