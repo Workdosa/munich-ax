@@ -7,25 +7,13 @@ const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 readingView.addEventListener("change", () => window.location.reload());
 
 if (readingView.matches) {
-  const qrStages = [...document.querySelectorAll(".slide-qr-stage")];
-
-  function updateCornerQr() {
-    const hasStageQr = qrStages.some(stage => {
-      const { top, bottom } = stage.getBoundingClientRect();
-      return top < window.innerHeight && bottom > 0;
-    });
-    document.documentElement.classList.toggle("reading-slide-qr", hasStageQr);
-  }
-
   // Open the same named Reveal section in the scrolling layout.
   function followSlideLink() {
     const [, slideId] = window.location.hash.match(/^#\/([a-z][\w-]*)(?:\/|$)/i) ?? [];
     const targetId = window.location.hash === "#/data/0" ? "qr-stage-data-agents" : slideId;
     if (targetId) document.getElementById(targetId)?.scrollIntoView();
-    updateCornerQr();
   }
 
-  window.addEventListener("scroll", updateCornerQr, { passive: true });
   followSlideLink();
   window.addEventListener("hashchange", followSlideLink);
 }
