@@ -1,0 +1,3 @@
+# Keep the local presenter script and preview server out of the public repository.
+/presenter/
+/preview.py

@@ -1,0 +1,123 @@
+:root {
+  color-scheme: light;
+  --paper: #fcfaf5;
+  --ink: #172120;
+  --accent: #205c51;
+  --tint: #e5efe9;
+  --line: #adc1b8;
+  --muted: #4a625a;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+.reveal {
+  font: 40px/1.34 system-ui, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+.reveal .slides { text-align: left; }
+.reveal h1, .reveal h2, .reveal h3, .reveal p, .reveal blockquote { margin: 0; }
+.reveal h1, .reveal h2, .reveal h3 {
+  line-height: 1.18;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+.reveal h1 { font-size: 88px; }
+.reveal h2 { font-size: 58px; }
+.reveal h3 { font-size: 38px; }
+.reveal a { color: var(--ink); text-decoration-color: var(--line); text-underline-offset: .14em; }
+.reveal a:hover, .reveal a:focus-visible { color: var(--accent); }
+.reveal .subtitle { margin-top: 38px; color: var(--accent); font-size: 42px; }
+.reveal .byline { margin-top: 12px; font-size: 33px; }
+.reveal .label, .reveal .source { color: var(--muted); font-size: 26px; font-weight: 650; }
+.choices, .intro, .closing-line { margin-top: 28px !important; }
+.reveal blockquote {
+  padding: 18px 27px;
+  margin: 15px 0 20px;
+  border-left: 6px solid var(--accent);
+  background: var(--tint);
+  font-weight: 650;
+}
+.order-cards, .inputs, .checks, .stage.pair, .discussion, .criteria { display: grid; gap: 20px; }
+.order-cards, .checks, .stage.pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.order-cards p, .pair > div { padding: 16px 22px; border-top: 2px solid var(--line); }
+.order-cards .label, .inputs .label { display: block; }
+.order-cards strong { margin-right: 18px; font-size: 54px; }
+.order-cards span:last-child, .rate { font-size: 34px; }
+.prompts { margin-top: 14px; color: var(--accent); font-weight: 650; }
+.reveal .memo {
+  margin-top: 14px;
+  padding: 11px 18px;
+  background: var(--tint);
+  color: var(--accent);
+  font-size: 34px;
+  font-weight: 650;
+}
+.comparisons { margin-top: 30px; }
+.pair h3 { margin-bottom: 15px; color: var(--accent); }
+.press + .press { margin-top: 40px; }
+.press h2 { font-size: 49px; }
+.press .source { margin-top: 15px; }
+.inputs { grid-template-columns: 1fr 1fr 1.65fr; }
+.inputs p { padding: 14px 17px; border: 2px solid var(--accent); font-size: 34px; }
+.inputs .label { margin-bottom: 8px; }
+.reveal .request { margin: 24px 0 16px; color: var(--accent); font-size: 44px; font-weight: 700; }
+.reveal .privacy { margin-top: 20px; color: var(--muted); font-size: 30px; }
+.checks p { border-top: 2px solid var(--line); padding-top: 10px; font-size: 38px; }
+.reveal .criteria { grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 28px 0; padding: 0; list-style: none; }
+.criteria li { padding: 22px 12px; border-top: 3px solid var(--accent); font-weight: 650; }
+.discussion { grid-template-columns: 300px minmax(0, 1fr); align-items: center; gap: 40px; margin-top: 32px; }
+.qr-slot {
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  background: var(--tint);
+  border: 2px dashed var(--line);
+  color: var(--muted);
+  font-size: 34px;
+}
+.qr-slot img { display: block; width: 100%; height: auto; }
+.discussion ul { margin: 0; padding-left: 1em; }
+.discussion li + li { margin-top: 13px; }
+.reveal .response { margin-top: 25px; color: var(--accent); font-weight: 750; }
+.reveal .controls { color: var(--accent); }
+.reveal .progress { color: var(--accent); background: var(--tint); }
+.reveal .slide-number { background: var(--ink); font-size: 15px; }
+
+.deck-mode .stages { display: grid; }
+.deck-mode .stages > .stage { grid-area: 1 / 1; align-self: center; }
+.deck-mode .reveal .fragment { transition: opacity .15s ease; }
+.deck-mode .stage.fragment.fade-out.visible { visibility: hidden; }
+.deck-mode .stage.fragment.current-visible:not(.current-fragment) { visibility: hidden; }
+
+html:not(.deck-mode) .reveal,
+html:not(.deck-mode) .reveal .slides { position: static; width: auto; height: auto; overflow: visible; }
+html:not(.deck-mode) .reveal { font-size: clamp(20px, 5.5vw, 34px); }
+html:not(.deck-mode) .reveal .slides > section {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  padding: 52px 6vw;
+  border-bottom: 1px solid var(--line);
+}
+html:not(.deck-mode) .reveal h1 { font-size: clamp(36px, 9vw, 68px); }
+html:not(.deck-mode) .reveal h2 { font-size: clamp(29px, 7vw, 51px); }
+html:not(.deck-mode) .reveal h3 { font-size: 1.15em; }
+html:not(.deck-mode) .reveal .stage + .stage { margin-top: 28px; }
+html:not(.deck-mode) .reveal :is(.subtitle, .byline, .rate, .memo, .request, .privacy, .qr-slot, .checks p, .inputs p, .order-cards span:last-child) { font-size: 1em; }
+html:not(.deck-mode) .reveal :is(.label, .source) { font-size: .78em; }
+html:not(.deck-mode) .reveal .order-cards strong { font-size: 1.25em; }
+html:not(.deck-mode) .reveal :is(.stage.pair, .discussion, .inputs, .checks, .criteria) { grid-template-columns: 1fr; }
+html:not(.deck-mode) .qr-slot { width: min(100%, 220px); }
+
+@media (prefers-reduced-motion: reduce) {
+  .deck-mode .reveal .fragment { transition: none; }
+}
+
+html:not(.deck-mode) .reveal .fragment {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
