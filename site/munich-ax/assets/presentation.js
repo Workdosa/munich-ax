@@ -6,6 +6,17 @@ const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 // rotating or resizing cannot leave the reading view with a locked deck.
 readingView.addEventListener("change", () => window.location.reload());
 
+if (readingView.matches) {
+  // Open the same named Reveal section in the scrolling layout.
+  function followSlideLink() {
+    const [, slideId] = window.location.hash.match(/^#\/([a-z][\w-]*)(?:\/|$)/i) ?? [];
+    if (slideId) document.getElementById(slideId)?.scrollIntoView();
+  }
+
+  followSlideLink();
+  window.addEventListener("hashchange", followSlideLink);
+}
+
 if (!readingView.matches && typeof Reveal !== "undefined") {
   document.documentElement.classList.add("deck-mode");
 

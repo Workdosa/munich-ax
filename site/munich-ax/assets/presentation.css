@@ -41,6 +41,19 @@ body {
   background: var(--tint);
   font-weight: 650;
 }
+.reveal .order-thesis { font-size: 96px; }
+.order-thesis em { color: var(--accent); font-style: normal; }
+.reveal .order-question { font-size: 72px; }
+.exam-result {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 48px;
+  align-items: center;
+  margin: 0;
+}
+.reveal .exam-score { margin-block: 20px 12px; color: var(--accent); font-size: 64px; font-weight: 750; }
+.exam-result .source { margin-top: 20px; }
+.exam-result img { display: block; width: auto; height: 590px; max-width: 100%; object-fit: contain; }
 .order-cards, .inputs, .checks, .stage.pair, .discussion, .criteria { display: grid; gap: 20px; }
 .order-cards, .checks, .stage.pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .order-cards p, .pair > div { padding: 16px 22px; border-top: 2px solid var(--line); }
@@ -117,6 +130,11 @@ html:not(.deck-mode) .reveal :is(.subtitle, .byline, .rate, .memo, .request, .pr
 html:not(.deck-mode) .reveal :is(.label, .source) { font-size: .78em; }
 html:not(.deck-mode) .reveal .order-cards strong { font-size: 1.25em; }
 html:not(.deck-mode) .reveal :is(.stage.pair, .discussion, .inputs, .checks, .criteria) { grid-template-columns: 1fr; }
+html:not(.deck-mode) .reveal .order-thesis { font-size: clamp(38px, 10vw, 72px); }
+html:not(.deck-mode) .reveal .order-question { font-size: clamp(30px, 7vw, 52px); }
+html:not(.deck-mode) .exam-result { grid-template-columns: 1fr; gap: 18px; }
+html:not(.deck-mode) .exam-result img { width: 100%; height: auto; }
+html:not(.deck-mode) .reveal .exam-score { font-size: 1.6em; }
 html:not(.deck-mode) .tool-grid { grid-template-columns: 1fr; }
 html:not(.deck-mode) .tool-grid img { height: auto; max-height: 300px; }
 html:not(.deck-mode) .qr-slot { width: min(100%, 220px); }
