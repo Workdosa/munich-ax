@@ -21,6 +21,7 @@ jobs:
           mkdir -p public/assets/reveal
           cp site/munich-ax/index.html public/index.html
           cp site/munich-ax/assets/presentation.css site/munich-ax/assets/presentation.js public/assets/
+          cp -R site/munich-ax/assets/examples public/assets/examples
           cp site/munich-ax/assets/reveal/reveal.css site/munich-ax/assets/reveal/reveal.js site/munich-ax/assets/reveal/LICENSE public/assets/reveal/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

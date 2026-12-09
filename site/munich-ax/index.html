@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="조승현">
-  <title>같은 품질로, 컴퓨터 앞에서는 더 짧게</title>
+  <title>Zero Compromise, Half the Time</title>
   <link rel="stylesheet" href="./assets/reveal/reveal.css">
   <link rel="stylesheet" href="./assets/presentation.css">
   <script defer src="./assets/reveal/reveal.js"></script>
@@ -14,7 +14,8 @@
   <main class="reveal" aria-label="뮌헨 한인 사업자를 위한 AX 발표">
     <div class="slides">
       <section id="cover">
-        <h1>같은 품질로,<br>컴퓨터 앞에서는 더 짧게</h1>
+        <h1>Zero Compromise,<br>Half the Time</h1>
+        <p class="cover-translation">타협 없는 결과물, 더 짧아진 업무 시간</p>
         <p class="subtitle">뮌헨 한인 사업자를 위한 AX 이야기</p>
         <p class="byline">조승현</p>
       </section>
@@ -59,21 +60,31 @@
         </div>
       </section>
 
+      <section id="ai-tools" aria-label="함께 살펴볼 네 가지 AI 도구">
+        <h2>함께 살펴볼 AI 도구</h2>
+        <div class="tool-grid">
+          <div><h3>구글 AI 모드</h3><img src="./assets/examples/google-ai.png" alt="구글 AI 모드 화면 예시"></div>
+          <div><h3>ChatGPT</h3><img src="./assets/examples/chatgpt.png" alt="ChatGPT 화면 예시"></div>
+          <div><h3>OpenClaw · Telegram</h3><img src="./assets/examples/digest.png" alt="Telegram의 OpenClaw 화면 예시"></div>
+          <div><h3>피클</h3><img src="./assets/examples/weather.jpg" alt="피클 화면 예시"></div>
+        </div>
+      </section>
+
       <section id="delegate" aria-label="같은 주문, 어디부터 맡길까">
         <h2>같은 주문, 어디부터 맡길까?</h2>
         <blockquote>“금요일에 도시락 12개, 배달도 되죠?”</blockquote>
         <div class="stages comparisons">
           <div class="stage fragment fade-out pair" data-fragment-index="0">
-            <div><h3>구글 AI 모드</h3><p>“무료 픽업을 독일어로 뭐라고 하지?”</p></div>
-            <div><h3>ChatGPT</h3><p>“배달 5유로, 픽업 무료라고 답장 써줘.”</p></div>
+            <div><h3>구글 AI 모드</h3><div class="components" aria-label="LLM"><span class="component"><span aria-hidden="true">◉</span> LLM</span></div><p>“무료 픽업을 독일어로 뭐라고 하지?”</p></div>
+            <div><h3>ChatGPT</h3><div class="components" aria-label="LLM, MCP"><span class="component"><span aria-hidden="true">◉</span> LLM</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⌘</span> MCP</span></div><p>“배달 5유로, 픽업 무료라고 답장 써줘.”</p></div>
           </div>
           <div class="stage fragment current-visible pair" data-fragment-index="0">
-            <div><h3>ChatGPT</h3><p>“제가 가격표를 찾아 붙일게요.”</p></div>
-            <div><h3>OpenClaw</h3><p>“연결된 가격표에서 조건을 찾아 답장을 준비해줘.”</p></div>
+            <div><h3>ChatGPT</h3><div class="components" aria-label="LLM, MCP"><span class="component"><span aria-hidden="true">◉</span> LLM</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⌘</span> MCP</span></div><p>“제가 가격표를 찾아 붙일게요.”</p></div>
+            <div><h3>OpenClaw</h3><div class="components" aria-label="LLM, MCP, Harness"><span class="component"><span aria-hidden="true">◉</span> LLM</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⌘</span> MCP</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⚙</span> Harness</span></div><p>“연결된 가격표에서 조건을 찾아 답장을 준비해줘.”</p></div>
           </div>
           <div class="stage fragment fade-in pair" data-fragment-index="1">
-            <div><h3>OpenClaw</h3><p>“쓰던 앱을 연결해 비서를 꾸릴래요.”</p></div>
-            <div><h3>피클</h3><p>“준비된 비서 앱을 열고 바로 일을 맡길래요.”</p></div>
+            <div><h3>OpenClaw</h3><div class="components" aria-label="LLM, MCP, Harness"><span class="component"><span aria-hidden="true">◉</span> LLM</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⌘</span> MCP</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⚙</span> Harness</span></div><p>“쓰던 앱을 연결해 비서를 꾸릴래요.”</p></div>
+            <div><h3>피클</h3><div class="components" aria-label="LLM, MCP, Harness, Skills"><span class="component"><span aria-hidden="true">◉</span> LLM</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⌘</span> MCP</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">⚙</span> Harness</span><span class="component-plus" aria-hidden="true">+</span><span class="component"><span aria-hidden="true">✦</span> Skills</span></div><p>“준비된 비서 앱을 열고 바로 일을 맡길래요.”</p></div>
           </div>
         </div>
       </section>
@@ -126,7 +137,7 @@
       <section id="discussion" aria-label="현장 의견과 질문">
         <h2>컴퓨터로 하는 일 중, 딱 하나만 맡긴다면?</h2>
         <div class="discussion">
-          <div class="qr-slot">QR 준비 중</div>
+          <div class="qr-slot"><svg viewBox="0 0 392 450" role="img" aria-label="JoSH에게 연락하는 WhatsApp QR 코드"><rect width="392" height="450" fill="white"/><text x="196" y="38" text-anchor="middle" fill="black" font-family="system-ui, sans-serif" font-size="34" font-weight="600">JoSH</text><svg x="0" y="55" width="392" height="392" viewBox="135 282 392 392"><image href="./assets/examples/whatsapp.jpg" width="661" height="785" /></svg></svg></div>
           <div>
             <ul>
               <li>지난주 컴퓨터로 가장 많이 한 일은?</li>

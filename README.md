@@ -23,6 +23,6 @@ HTML·CSS·JavaScript 또는 이미지 파일을 저장하면 해당 미리보�
 
 ## QR 교체와 향후 Pages 배치
 
-실제 WhatsApp QR 원본을 받으면 `site/munich-ax/assets/`에 저장하고 마지막 장의 `.qr-slot` 안에서 ‘QR 준비 중’을 `<img src="./assets/whatsapp-qr.png" alt="WhatsApp으로 조승현에게 메시지 보내기">`로 교체합니다. 행사 전에 휴대폰으로 스캔해 수신 대상을 확인합니다.
+현재 마지막 장은 제공된 WhatsApp 이미지를 `site/munich-ax/assets/examples/whatsapp.jpg`에서 표시합니다. 교체하려면 같은 파일을 바꾸거나 마지막 장의 이미지 경로를 수정하세요. 행사 전에 휴대폰으로 스캔해 수신 대상을 확인합니다.
 
 향후 프로젝트 Pages 아티팩트 루트에는 `site/munich-ax/`의 **내용물**인 `index.html`과 `assets/`를 배치합니다. 프로젝트명 `munich-ax`가 공개 URL에 경로를 부여합니다. 노트 페이지는 로컬에서 엽니다.
